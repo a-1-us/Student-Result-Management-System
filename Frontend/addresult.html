@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student</title>
+    <!-- Removed link to styles.css -->
+</head>
+<body>
+    <h1>Add Student</h1>
+    <form id="addStudentForm">
+        <label for="studentId">Student ID:</label>
+        <input type="text" id="studentId" name="student_id" required><br>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br>
+
+        <label for="rollNo">Roll No:</label>
+        <input type="text" id="rollNo" name="roll_no" required><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br>
+
+        <label for="departmentId">Department ID:</label>
+        <input type="text" id="departmentId" name="department_id" required><br>
+
+        <label for="yearId">Year ID:</label>
+        <input type="text" id="yearId" name="year_id" required><br>
+
+        <button type="submit">Add Student</button>
+    </form>
+
+    <div id="successMessage"></div> <!-- Success message element -->
+
+    <script src="addresult.js"></script> <!-- Link to JavaScript -->
+</body>
+</html>
